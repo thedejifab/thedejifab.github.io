@@ -1,6 +1,6 @@
 ---
 title: "GTA VI"
-date: 2026-11-28T11:54:47+01:00
+date: 2026-11-29T11:54:47+01:00
 slug: "gta-vi"
 description: "GTA VI, and little joys"
 keywords: []
