@@ -10,7 +10,7 @@ math: false
 toc: false
 ---
 
-Earlier in the year, I [wrote](../blog/if-magic-wand.md) about self-agency and the act of doing. At the time, I had come to a realisation that I had more potential to just do than I was putting to use, and I was writing to myself about what needed to change in the new year.
+Earlier in the year, I [wrote](/blog/if-magic-wand/) about self-agency and the act of doing. At the time, I had come to a realisation that I had more potential to just do than I was putting to use, and I was writing to myself about what needed to change in the new year.
 
 From where I stood in January, the worst possible outcome from writing that sort of instructive message [to myself] was ending up in a position where life got in the way, I stopped paying attention to the things I wrote and landed in December feeling like I had betrayed myself - in which case, I may surmise that I would have been better off not even writing the piece in the first place.
 
